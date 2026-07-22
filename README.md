@@ -4,7 +4,12 @@
   <img src="screenshots/saveman.png">
 </div>
 
+A save manager for Illwinter's [Dominions 6](https://www.illwinter.com/dom6/). Dominions is rather infamous for being esoteric and having many interactions and Illwinter doesn't have anything to
+support copying or even renaming saves in-game, at most you can delete the saves and sort by name or date. This results in having to manually copy saves to test interactions and possibly generating
+multiple new saves to attempt certain strategies.
+
 ## Main Features
+
 - **Manage Saves**
     - Copy and Delete saves within a single interface
     - Organize the saves through renaming or simply writing a brief note
