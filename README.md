@@ -28,7 +28,7 @@
 1. **Clone** this repository
    ```bash
    git clone https://github.com/jigle250/Dominions6SaveManager.git
-   cd Dom6-SaveMan
+   cd Dominions6SaveManager
    ```
 
 2. **Install** dependencies
